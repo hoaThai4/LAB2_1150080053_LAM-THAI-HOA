@@ -17,7 +17,6 @@ pom.xml                      Maven, package week_02, main class week_02.frm_Menu
 src/main/java/week_02/       20 lớp Java (Cipher + form Swing)
 sql/                         00_Bat_TCP_14333_MixedMode.ps1, 01_Tao_CSDL.sql, 02_Tao_Tai_Khoan_SQL.sql, 03_Kiem_Tra_Du_Lieu.sql
 python/aes_cbc_gui.py        Bài nâng cao 02 (AES-CBC)
-screenshots/                 Ảnh kết quả chạy trên máy
 LAB11_CNPM1_1150080053_Lâm Thái Hòa.docx   Báo cáo
 ```
 
